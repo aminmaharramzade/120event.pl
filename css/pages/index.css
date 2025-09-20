@@ -1,0 +1,180 @@
+/* header */
+header {
+  background-color: #131313;
+  height: 94px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  border-bottom: 1px solid var(--secondTextColor);
+}
+
+.header-left h1 {
+  font-family: var(--mainTextFont);
+  color: var(--mainTextColor);
+  font-size: 12px;
+}
+
+.header-center h1 {
+  font-family: var(--mainTextFont);
+  color: var(--mainTextColor);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.header-right {
+  display: flex;
+  gap: 12px;
+}
+
+/* reusable button */
+.btn {
+  background: linear-gradient(90deg, #8b0000 0%, #00008b 100%);
+  color: var(--mainTextColor);
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-family: var(--secondaryTextFont);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* layout */
+main {
+  display: flex;
+  /* height: calc(100vh - 94px); səhifənin qalan hissəsi */
+}
+
+/* body */
+body {
+  background: var(--primaryColor);
+}
+
+/* navbar */
+.navbar {
+  display: flex;
+  flex-direction: column;
+  width: 247px;
+  /* background-color: #131313; */
+  border-right: 1px solid var(--secondTextColor);
+  padding-top: 24px;
+}
+
+.navbar a {
+  font-family: var(--secondaryTextFont);
+  color: var(--secondTextColor);
+  text-decoration: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  transition: 0.3s;
+  font-size: 18px;
+  margin: 4px 0;
+  text-align: center;
+}
+
+.navbar a.active,
+.navbar a:hover {
+  background: linear-gradient(90deg, #8b0000 0%, #00008b 100%);
+  color: #fff;
+}
+
+/* main content */
+.main-content {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* solda geniş, sağda dar */
+  background-color: var(--primaryColor);
+  min-height: calc(100vh - var(--header-height, 94px));
+  /* overflow-y: auto; */
+}
+
+/* events */
+.events {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.events-top {
+  border-right: 1px solid var(--secondTextColor);
+  padding-right: 24px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.events h1 {
+  font-family: var(--mainTextFont);
+  color: var(--mainTextColor);
+  font-size: 32px;
+}
+
+.events p {
+  font-family: var(--secondaryTextFont);
+  color: var(--secondTextColor);
+  font-size: 16px;
+}
+
+/* event cards */
+.events-cards {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+  width: 100%;
+}
+
+.card {
+  background: #1b1b1b;
+  padding: 16px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  color: var(--mainTextColor);
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: var(--secondTextColor);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* my account */
+.my-account {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 464px;
+  gap: 16px;
+}
+
+.my-account h2 {
+  font-family: var(--mainTextFont);
+  color: var(--mainTextColor);
+  font-size: 32px;
+}
+
+.my-account p {
+  font-family: var(--secondaryTextFont);
+  color: var(--secondTextColor);
+  font-size: 16px;
+}
+
+.my-account img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}

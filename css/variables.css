@@ -1,0 +1,9 @@
+:root {
+  --mainTextFont: 'Saira', sans-serif;
+  --secondaryTextFont: 'Quicksand', sans-serif;
+  --mainTextColor: #fff;
+  --blackTextColor: #0d0d0d;
+  --secondTextColor: #bfbfbf;
+  --primaryColor: #090817;
+  --buttonColor: #e50914;
+}
